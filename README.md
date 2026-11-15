@@ -8,7 +8,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.7.10_to_26.3-67b96b?style=flat-square)
 ![Loaders](https://img.shields.io/badge/loaders-Fabric_%2F_NeoForge_%2F_Forge-d6b26b?style=flat-square)
 
-[Download](https://github.com/XsoraS/purescale/releases) · [Discord](https://discord.gg/XgH4EpyPD2) · [Video](https://www.youtube.com/watch?v=xIIHwB45ZEw)
+[Download](https://github.com/XsoraS/purescale/tree/main/mods) · [Discord](https://discord.gg/XgH4EpyPD2) · [Video](https://www.youtube.com/watch?v=xIIHwB45ZEw)
 
 </div>
 
@@ -25,7 +25,7 @@ Start with Quality and see how it feels. You can spend an afternoon adjusting ev
 3. Choose an upscaler. For a native mode, click **Get** to download its runtime. Progress appears as a percentage.
 4. Restart after the runtime has finished installing.
 
-If you prefer to install it yourself, download the matching runtime ZIP from [Releases](https://github.com/XsoraS/purescale/releases) and extract it into `purescale_natives` inside the game instance. Keep the subfolders in place. [Runtime packages](NATIVE-PACKAGES.md) lists the exact files.
+If you prefer to install it yourself, download the matching runtime ZIP from [Releases](https://github.com/XsoraS/purescale/tree/main/mods) and extract it into `purescale_natives` inside the game instance. Keep the subfolders in place. [Runtime packages](NATIVE-PACKAGES.md) lists the exact files.
 
 ## Download native runtimes
 
