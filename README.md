@@ -2,7 +2,7 @@
 
 # PureScale
 
-**Upscaling & frame generation for Minecraft — no ReShade required.**
+**Upscaling & frame generation for Minecraft, no ReShade required.**
 
 ![Version](https://img.shields.io/badge/version-1.3.6-72a7ff?style=flat-square)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.3.2_to_26.4-67b96b?style=flat-square)
@@ -20,7 +20,7 @@
 - **Built-in upscalers & frame generation** work out of the box with no extra downloads.
 - **PureScale Modern** adds native **NVIDIA DLSS Super Resolution / DLAA**, **DLSS Frame Generation**, **AMD FSR 4.1**, and experimental **Neural Rendering** directly through the mod's native runtimes.
 
-> **Tip:** Start with the **Quality** preset and play. PureScale shines most when your GPU is the bottleneck — especially at 1440p/4K or with heavy shader packs.
+> **Tip:** Start with the **Quality** preset and play. PureScale shines most when your GPU is the bottleneck, especially at 1440p/4K or with heavy shader packs.
 
 ---
 
