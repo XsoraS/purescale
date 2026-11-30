@@ -18,7 +18,7 @@
 **PureScale** renders Minecraft's 3D world at a lower internal resolution (or higher for SSAA) and reconstructs it to your display's native resolution. The HUD, menus, inventory text, and icons stay native so the UI always remains crisp.
 
 - **Built-in upscalers & frame generation** work out of the box with no extra downloads.
-- **PureScale Modern** adds native **NVIDIA DLSS Super Resolution / DLAA**, **DLSS Frame Generation**, **AMD FSR 4.1**, and experimental **Neural Rendering** directly through the mod's native runtime package.
+- **PureScale Modern** adds native **NVIDIA DLSS Super Resolution / DLAA**, **DLSS Frame Generation**, **AMD FSR 4.1**, and experimental **Neural Rendering** directly through the mod's native runtimes.
 
 > **Tip:** Start with the **Quality** preset and play. PureScale shines most when your GPU is the bottleneck — especially at 1440p/4K or with heavy shader packs.
 
@@ -30,22 +30,31 @@
 2. Launch Minecraft and press **F9** to open the PureScale menu.
 3. Pick an upscaler:
    - **Built-in modes** work immediately.
-   - **Native modes (DLSS / FSR 4.1 / Neural Rendering)** require the native runtime package below. You can click **Get** in-game or install it manually.
-4. Restart Minecraft after installing the native runtimes.
+   - **Native modes (DLSS / FSR 4.1 / Neural Rendering)** require the native runtimes. Click **Get** in-game to download them automatically, or install them manually below.
+4. Restart Minecraft after the runtimes finish installing.
 
 ---
 
-## Native Runtimes (All-in-One)
+## Native Runtimes (Windows x64)
 
-All native runtimes for **Windows x64** are bundled into a single archive:
+### Recommended: All-in-One Bundle
 
-| Package | Includes | Download |
-| :--- | :--- | :--- |
-| **PureScale Natives (AMD + NVIDIA)** | DLSS Super Resolution / DLAA, DLSS Frame Generation, FSR 4.1, Neural Rendering *(experimental)* | [**Download Windows x64 ZIP (~194 MB)**](https://github.com/XsoraS/purescale/releases/download/dlss_fsr_fg_neural_rendering/PureScale-Natives-AMD-NVIDIA-Windows-x64.zip) |
+Download everything (DLSS SR/DLAA, DLSS FG, FSR 4.1, and experimental Neural Rendering) in a single archive:
+
+- [**Download PureScale Natives All-in-One (Windows x64 ZIP)**](https://github.com/XsoraS/purescale/releases/download/dlss_fsr_fg_neural_rendering/PureScale-Natives-AMD-NVIDIA-Windows-x64.zip)
+
+### Individual Packages (also used by in-game **Get**)
+
+| Runtime | Direct download |
+| :--- | :--- |
+| **DLSS Super Resolution** | [Download DLSS SR for Windows x64](https://github.com/XsoraS/purescale/releases/latest/download/purescale-modern-dlss-win64.zip) |
+| **DLSS Frame Generation** | [Download DLSS SR + FG for Windows x64](https://github.com/XsoraS/purescale/releases/latest/download/purescale-modern-dlss-fg-win64.zip) |
+| **FSR 4.1** | [Download FSR 4.1 for Windows x64](https://github.com/XsoraS/purescale/releases/latest/download/purescale-modern-fsr41-win64.zip) |
+| **Neural Rendering** *(experimental)* | [Download experimental NR runtime for Windows x64](https://github.com/XsoraS/purescale/releases/latest/download/purescale-modern-dlss-nr-win64.zip) |
 
 ### Manual installation
 
-1. Download `PureScale-Natives-AMD-NVIDIA-Windows-x64.zip` from the link above (or from the [release page](https://github.com/XsoraS/purescale/releases/tag/dlss_fsr_fg_neural_rendering)).
+1. Download the All-in-One ZIP (or the specific runtime ZIP you need) from above or from the [release page](https://github.com/XsoraS/purescale/releases/tag/dlss_fsr_fg_neural_rendering).
 2. Open your Minecraft instance folder and locate `purescale_natives` (create it if it does not exist).
 3. Extract the contents of the ZIP into `purescale_natives`, keeping all subfolders intact.
 4. Restart Minecraft.
