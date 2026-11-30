@@ -41,7 +41,7 @@
 
 Download everything (DLSS SR/DLAA, DLSS FG, FSR 4.1, and experimental Neural Rendering) in a single archive:
 
-- [**Download PureScale Natives All-in-One (Windows x64 ZIP)**](https://github.com/XsoraS/purescale/releases/download/dlss_fsr_fg_neural_rendering/PureScale-Natives-AMD-NVIDIA-Windows-x64.zip)
+- [**Download PureScale Natives All-in-One (Windows x64 ZIP)**](https://github.com/XsoraS/purescale/releases/download/dlss_fsr_fg_neural_rendering/PureScale-Natives-Windows-x64.zip)
 
 ### Individual Packages (also used by in-game **Get**)
 
